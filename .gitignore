@@ -1,0 +1,17 @@
+/build/
+/dist/
+*.exe
+*.zip
+*.test
+*.prof
+*.log
+
+/.idea/
+/.vscode/
+*.iml
+Thumbs.db
+.DS_Store
+
+.env
+.env.*
+lockfile
